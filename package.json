@@ -1,0 +1,13 @@
+{
+  "name": "kanch-travel",
+  "version": "1.0.0",
+  "description": "Kanch Travel — Armenia tours landing page",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
